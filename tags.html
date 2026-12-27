@@ -1,0 +1,13 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+<h1>Tags</h1>
+<p>{% for t in site.tags %}<a class="tag" href="#{{ t[0] | slugify }}">#{{ t[0]
+    }} {{ t[1].size }}</a> {% endfor %}</p>
+{% for t in site.tags %}<h2 id="{{ t[0] | slugify }}">#{{ t[0] }}</h2>
+<ul class="list">{% for p in t[1] %}<li><span><a
+        href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.summary
+      %}<br><small>{{ p.summary }}</small>{% endif %}</span></li>{%
+  endfor %}</ul>{% endfor %}

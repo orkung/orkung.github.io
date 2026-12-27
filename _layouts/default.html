@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip | truncate: 160 }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<script>
+function toggleTheme() {
+  const root = document.documentElement;
+  const current = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  root.dataset.theme = current === 'dark' ? 'light' : 'dark';
+  localStorage.setItem('theme', root.dataset.theme);
+}
+// In <head> so a saved theme applies before the first paint
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+</script>
+</head><body>
+<header><a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<nav><a href="{{ '/directories/' | relative_url }}">directories</a><a href="{{ '/tags/' | relative_url }}">tags</a><a href="{{ '/cavit_orkun_gunay_cv_en_published.pdf' | relative_url }}">CV</a><button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">◐</button></nav></header>
+<main>{{ content }}</main>
+</body></html>

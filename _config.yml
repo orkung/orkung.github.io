@@ -1,0 +1,7 @@
+title: Anlatabildiklerim
+description: Öğrendiklerimi paylaştığım web sitem
+url: https://orkung.github.io
+permalink: /:categories/:year/:title/
+markdown: kramdown
+highlighter: rouge
+exclude: [README.md]

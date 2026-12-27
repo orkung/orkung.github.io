@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">
+    {% for c in page.categories %} <a
+      href="{{ '/directories/' | relative_url }}#{{ c | slugify }}">{{ c
+      }}/</a>{% endfor %}
+    {% for t in page.tags %} <a class="tag"
+      href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">#{{ t }}</a>{%
+    endfor %}</p>
+  {{ content }}
+</article>
