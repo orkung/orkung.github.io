@@ -1,0 +1,13 @@
+---
+layout: default
+title: Directories
+permalink: /directories/
+---
+<h1>Directories</h1>
+{% for c in site.categories %}<h2 id="{{ c[0] | slugify }}">{{ c[0] }}/
+  <small>{{ c[1].size }}</small></h2>
+<ul class="list">{% for p in c[1] %}<li><span><a
+        href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.summary
+      %}<br><small>{{ p.summary }}</small>{% endif %}</span></li>
+  {%
+  endfor %}</ul>{% endfor %}

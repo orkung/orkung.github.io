@@ -1,0 +1,7 @@
+title: Anlatabildiklerim
+description: Notes on DevOps.
+url: https://orkung.github.io
+permalink: /:categories/:year/:title/
+markdown: kramdown
+highlighter: rouge
+exclude: [README.md]

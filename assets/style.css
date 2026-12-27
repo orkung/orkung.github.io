@@ -1,0 +1,295 @@
+/* Catppuccin: Latte (light), Macchiato (dark). Follows the OS until toggled. */
+:root {
+  color-scheme: light dark;
+  --base: light-dark(#eff1f5, #24273a);
+  --mantle: light-dark(#e6e9ef, #1e2030);
+  --crust: light-dark(#dce0e8, #181926);
+  --text: light-dark(#4c4f69, #cad3f5);
+  --sub: light-dark(#6c6f85, #a5adcb);
+  --s0: light-dark(#ccd0da, #363a4f);
+  --s1: light-dark(#bcc0cc, #494d64);
+  /* Latte overlay0 is too faint for text, so light uses subtext0 */
+  --o0: light-dark(#6c6f85, #6e738d);
+  --o2: light-dark(#7c7f93, #939ab7);
+  --blue: light-dark(#1e66f5, #8aadf4);
+  --mauve: light-dark(#8839ef, #c6a0f6);
+  --green: light-dark(#40a02b, #a6da95);
+  --peach: light-dark(#fe640b, #f5a97f);
+  --yellow: light-dark(#df8e1d, #eed49f);
+  --rosewater: light-dark(#dc8a78, #f4dbd6);
+  --teal: light-dark(#179299, #8bd5ca);
+  --red: light-dark(#d20f39, #ed8796)
+}
+
+:root[data-theme="light"] {
+  color-scheme: light
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark
+}
+
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  background: var(--base);
+  color: var(--text);
+  font: 17px/1.7 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif
+}
+
+header,
+main,
+footer {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.2rem 1.2rem
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline
+}
+
+nav a {
+  margin-left: 1.2rem;
+  color: var(--sub)
+}
+
+.theme-toggle {
+  margin-left: 1.2rem;
+  padding: 0 .3rem;
+  border: 0;
+  background: none;
+  color: var(--sub);
+  font: inherit;
+  cursor: pointer
+}
+
+.theme-toggle:hover {
+  color: var(--mauve)
+}
+
+.brand {
+  font: 600 1.1rem ui-monospace, monospace;
+  color: var(--mauve)
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none
+}
+
+a:hover {
+  color: var(--mauve);
+  text-decoration: underline
+}
+
+h1,
+h2 {
+  line-height: 1.25;
+  color: var(--text)
+}
+
+h2 small {
+  color: var(--o0);
+  font-weight: 400
+}
+
+.list {
+  list-style: none;
+  padding: 0
+}
+
+.list li {
+  display: flex;
+  gap: 1rem;
+  padding: .3rem 0
+}
+
+/* Landing page: one column per directory, stacks on narrow screens */
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 0 2rem
+}
+
+.columns section {
+  min-width: 0;
+  overflow-wrap: break-word
+}
+
+body:has(.columns) :is(header, main) {
+  max-width: 72rem
+}
+
+time,
+.meta {
+  color: var(--o0);
+  font: .85rem ui-monospace, monospace
+}
+
+.list time {
+  flex: none;
+  padding-top: .2rem
+}
+
+.tag {
+  color: var(--green);
+  font: .85rem ui-monospace, monospace;
+  margin-right: .5rem
+}
+
+code {
+  background: var(--mantle);
+  color: var(--peach);
+  padding: .1em .3em;
+  border-radius: 4px;
+  font-size: .9em
+}
+
+pre {
+  background: var(--mantle);
+  padding: 1rem;
+  border-radius: 6px;
+  overflow: auto
+}
+
+pre code {
+  background: none;
+  color: var(--text);
+  padding: 0
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--mauve);
+  color: var(--sub)
+}
+
+img {
+  max-width: 100%
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--s1)
+}
+
+footer {
+  color: var(--o0);
+  font-size: .85rem
+}
+
+::selection {
+  background: var(--s1)
+}
+
+/* Code blocks (Rouge) */
+.highlight {
+  background: var(--mantle);
+  border-radius: 6px;
+  margin: 1rem 0
+}
+
+.highlight pre {
+  margin: 0;
+  background: none;
+  color: var(--text)
+}
+
+.highlight .c,
+.highlight .c1,
+.highlight .cm,
+.highlight .cs,
+.highlight .cp {
+  color: var(--o0);
+  font-style: italic
+}
+
+.highlight .k,
+.highlight .kd,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr,
+.highlight .ow {
+  color: var(--mauve)
+}
+
+.highlight .kt,
+.highlight .nc,
+.highlight .no {
+  color: var(--yellow)
+}
+
+.highlight .s,
+.highlight .s1,
+.highlight .s2,
+.highlight .sb,
+.highlight .sc,
+.highlight .sd,
+.highlight .se,
+.highlight .si,
+.highlight .sx {
+  color: var(--green)
+}
+
+.highlight .m,
+.highlight .mi,
+.highlight .mf,
+.highlight .mh,
+.highlight .mo,
+.highlight .il,
+.highlight .kc {
+  color: var(--peach)
+}
+
+.highlight .nf,
+.highlight .nb,
+.highlight .fm,
+.highlight .bp {
+  color: var(--blue);
+  font-style: italic
+}
+
+.highlight .na,
+.highlight .nt {
+  color: var(--blue)
+}
+
+.highlight .nv,
+.highlight .vi,
+.highlight .vg,
+.highlight .vc {
+  color: var(--rosewater)
+}
+
+.highlight .nn,
+.highlight .ne {
+  color: var(--peach)
+}
+
+.highlight .o {
+  color: var(--teal)
+}
+
+.highlight .p {
+  color: var(--o2)
+}
+
+.highlight .gd {
+  color: var(--red)
+}
+
+.highlight .gi {
+  color: var(--green)
+}
+
+.highlight .err {
+  color: var(--red);
+  background: none
+}
