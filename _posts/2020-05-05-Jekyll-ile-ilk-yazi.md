@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: Jekyll ile İlk Yazı
 date: '2020-05-05'
+redirect_from: ['/blog/tutorials/Jekyll-ile-ilk-yazi/']
 tags: ['jekyll', 'tutorial', 'blogging']
 excerpt: Jekyll static site generator ile blog yazımı
 ---

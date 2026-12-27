@@ -3,6 +3,7 @@ layout: post
 categories: [sysadm]
 title: Linux Swap Alanı Yönetimi
 date: '2018-03-14'
+redirect_from: ['/blog/tutorials/linux-swap-alani-yonetimi/']
 tags: ['swap', 'memory', 'ram']
 excerpt: Linuxta default gelen swap alanı hakkında
 ---

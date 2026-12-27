@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: VscodeVim kullanimi
 date: '2025-06-26'
+redirect_from: ['/blog/tech/vscodevim-notlari/']
 tags: ['vim', 'vscode', 'vim-surround']
 excerpt: VscodeVim eklentilerini etkili kullanmak
 ---

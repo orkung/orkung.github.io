@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: Vscode Kısayollarım
 date: '2021-12-03'
+redirect_from: ['/blog/tech/Vscode-Notlari/']
 tags: ['vscode', 'keybindings', 'shortcuts']
 excerpt: Vscodeda kullandigim klavye kisayollari
 ---

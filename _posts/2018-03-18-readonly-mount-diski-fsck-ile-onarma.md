@@ -3,6 +3,7 @@ layout: post
 categories: [sysadm]
 title: Read-Only Baglanan LVM Diskin Fsck ile Onarımı
 date: '2018-03-18'
+redirect_from: ['/blog/tutorials/readonly-mount-diski-fsck-ile-onarma/']
 tags: ['recovery', 'linux', 'kurtarma']
 excerpt: Root diski read-only bağlıyken kurtarma
 ---

@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: Vivaldi Tarayıcı Özellikleri
 date: '2022-12-10'
+redirect_from: ['/blog/tutorials/vivaldi-notlari/']
 tags: ['browser', 'web', 'features']
 excerpt: Vivaldi Web Browser kullanimi
 ---

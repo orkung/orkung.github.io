@@ -3,6 +3,7 @@ layout: post
 categories: [sysadm]
 title: QEMU/KVM Notları
 date: '2020-05-05'
+redirect_from: ['/blog/tech/qemu-kvm-notlari/']
 tags: ['qemu', 'kvm', 'virtualization']
 excerpt: Linuxta Sanal Makina Yonetimi
 ---

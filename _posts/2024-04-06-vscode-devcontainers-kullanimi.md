@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: Vscode Devcontainers Kullanımı
 date: '2024-04-06'
+redirect_from: ['/blog/tutorials/vscode-devcontainers-kullanimi/']
 tags: ['vscode', 'devcontainers', 'containerization']
 excerpt: Vscode Devcontainers nasil kullanilir
 ---

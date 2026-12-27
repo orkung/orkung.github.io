@@ -3,6 +3,7 @@ layout: post
 categories: [sysadm]
 title: San Disklerin Centos7'ye Tanıtılması
 date: '2018-08-29'
+redirect_from: ['/blog/tutorials/San-disklerin-Centos7ye-tanitilmasi/']
 tags: ['Centos7', 'SAN', 'iscsi', 'multipath', 'firewall', 'linux', 'storage']
 excerpt: SAN Disk Bağlama
 ---

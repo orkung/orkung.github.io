@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: ntfy.sh servis kullanımı
 date: '2022-12-18'
+redirect_from: ['/blog/tech/ntfysh-notlari/']
 tags: [notification, curl, android]
 excerpt: ntfy.sh ile erisim engeli olan yerlerde data paylasma
 ---

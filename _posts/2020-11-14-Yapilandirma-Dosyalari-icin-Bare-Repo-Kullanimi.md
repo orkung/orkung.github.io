@@ -3,6 +3,7 @@ layout: post
 categories: [sysadm]
 title: Yapılandırma Dosyaları için Bare Repo Kullanımı
 date: '2020-11-14'
+redirect_from: ['/blog/tutorials/Yapilandirma-Dosyalari-icin-Bare-Repo-Kullanimi/']
 tags: ['dotfiles', 'git']
 excerpt: Git ile linux config dosyalarini coklu ortamda out-of-box kullanma
 ---

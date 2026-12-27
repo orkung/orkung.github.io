@@ -4,6 +4,7 @@ categories: [devops]
 render_with_liquid: false
 title: ELK Notlari
 date: '2020-05-05'
+redirect_from: ['/blog/tech/elk-notlari/']
 tags: ['elk', 'monitoring', 'alerting']
 excerpt:
 ---

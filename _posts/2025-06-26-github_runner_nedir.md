@@ -3,6 +3,7 @@ layout: post
 categories: [devops]
 title: Github CI/CD Notlari
 date: '2025-06-26'
+redirect_from: ['/blog/tech/github_runner_nedir/']
 tags: ['github', 'runner', 'deployment', 'workflows', 'actions', 'cicd']
 excerpt: Github Runner, Workflows, Actions nedir, nasil kullanilir?
 ---

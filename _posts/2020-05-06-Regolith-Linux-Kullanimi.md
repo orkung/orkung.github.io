@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: Regolith Linux Kullanımı
 date: '2020-05-06'
+redirect_from: ['/blog/tutorials/Regolith-Linux-Kullanimi/']
 tags: ['regolith', 'linux', 'i3wm', 'gnome']
 excerpt: Regolith Linux ile verimli bir çalışma ortamı oluşturma
 ---

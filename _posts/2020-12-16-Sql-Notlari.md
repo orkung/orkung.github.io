@@ -3,6 +3,7 @@ layout: post
 categories: [sysadm]
 title: Sql Notları
 date: '2020-12-16'
+redirect_from: ['/blog/tech/Sql-Notlari/']
 tags: ['sql', 'pl/sql', 'dml']
 excerpt: PL/Sql komutlari
 ---

@@ -3,6 +3,7 @@ layout: post
 categories: [tools]
 title: Geliştirme Araçlarına Dair Notlar
 date: '2020-11-24'
+redirect_from: ['/blog/tech/Gelistirme-Araclarina-Dair-Notlar/']
 tags: ['pyenv', 'rvm', 'virtualenv']
 excerpt: Linux'ta gelisticiler icin kullanisli araclar
 ---
